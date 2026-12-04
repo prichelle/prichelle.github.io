@@ -158,7 +158,15 @@ Understanding the security separation between REST and SOAP in IWHI SaaS is crit
      -H 'Content-Type: application/x-www-form-urlencoded' \
      -d 'grant_type=client_credentials&client_id=<CLIENT_ID>&client_secret=<CLIENT_SECRET>&scope=postEchoFs'
    ```
+
    This returns an `access_token`.
+   
+   If it doesn't work try:   
+   ```bash
+   curl -X POST 'https://dev762.a-fra-c1.int.ipaas.automation.ibm.com/integration/oauth/token' \
+     -H 'Content-Type: application/x-www-form-urlencoded' \
+     -d 'grant_type=client_credentials&client_id=<CLIENT_ID>&client_secret=<CLIENT_SECRET>&scope=postEchoFs'
+   ```
 
 ### B. Configuring Instance API Key for SOAP Web Services.  
 
